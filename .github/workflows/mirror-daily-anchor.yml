@@ -1,0 +1,38 @@
+name: Mirror Daily WorkAtlas RFC 3161 Anchor
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest public anchor and Falcon-512 public key
+        run: |
+          mkdir -p anchors
+          curl -sf "https://workatlas.co/api/notary/public-key" | python3 -m json.tool > anchors/public-key.json
+          curl -sf "https://workatlas.co/api/anchors/latest" | python3 -m json.tool > anchors/latest.json
+          ANCHOR_DATE=$(python3 -c "import json; print(json.load(open('anchors/latest.json'))['date'])")
+          cp anchors/latest.json "anchors/${ANCHOR_DATE}.json"
+          curl -sf "https://workatlas.co/api/anchors/${ANCHOR_DATE}.tsr" -o "anchors/${ANCHOR_DATE}.tsr"
+          echo "ANCHOR_DATE=${ANCHOR_DATE}" >> "$GITHUB_ENV"
+
+      - name: Commit new anchor if changed
+        run: |
+          git config user.name "workatlas-anchor-mirror[bot]"
+          git config user.email "workatlas@gethenintelligence.com"
+          git add anchors/
+          if git diff --cached --quiet; then
+            echo "No anchor changes to commit."
+          else
+            git commit -m "chore(anchors): mirror daily RFC 3161 Merkle anchor for ${ANCHOR_DATE}"
+            git push
+          fi

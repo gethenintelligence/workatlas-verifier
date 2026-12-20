@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "algorithm": "FALCON-512",
+    "standard": "NIST FN-DSA (Falcon-512 Post-Quantum Lattice Signature)",
+    "key_fingerprint": "falcon512:sha256:cd1d8ff2f1b88c561c44",
+    "public_key_base64": "CSPAi8P0JOOe+XcT5WhiuHgawulADV25lXspnvRu0qLy3ZFmW1T16pDluDEw8OJcDRF57iOjWxJoitK357ZER0k8dWZzaottKIj42UeucwqSKcRorl+d4DfMR4ItmqYXAyr6IFjfxTcku2FsvRFQbXeVMdi1ZBcGYEEfKDbllrF9UGE8lZUZgKQXkBw4vNa9QzNMZHSIxFZdJIJhLQoxDFgnri0rkHQrQXnZxcJp5FOxhQmUSM1NPPhCOgasgT2JXllHqWhojpAhqgRouA16wZubFLQ6VQDx0LWuGWSm5wybpHGlEx+tjVG51Ym/ocwBQNo6G9zZrenuMiIedKoQ8PBSESw05pJx8sppLOH7KgUFJrxFaNvNBH4Qkj40kFeyXnClUDVMvFt63NtfmhOJ3ptE38lsgvzLccmrsyY5FCQ/hvKQ/YH2MyXnDKG0IIBWYn6hyAFAVgJr8LX5g+doierBhidAviaWg3j2Lss5AN2yTJI5LMp6sC8kZ1IarWioyx8i+Kfq4sqlBWIeO/xjlEFCXJkBCWm0WNaGs45vCjY5J5VSFSQ56ejNp4IK8jT3aG5gZPaphfIMyDTNmealXYa7aZngg8ECLKWII4Doap/qrvWcbvo2Eka0tNiaBbGeAlCOK56prWf4LYqflUPqgM/wujHyF3sLuzk4wSi/ipYheDg1qovpWQE8KxWfRB5g/3X+UAWs+GEHspK1fdY+IUsHZE+AL2duLn9sarg4WkkxXXqb+mkiCnlc/4AQ5qdppRWTDpFTWHKSOTvp/jVhuhRCTeQaLGK5TdHikPlKgANF+CqYScL3bcxclCM4mZh5XSjEIasck2+5NQv3lJgufGZQoxHoliqwZ0Vu1aO5KJf8SSJUFlfprAzVJYmxijNJrnL8e+h44ymQpdhyw1ApMhTTxUFB869xAQT1So0OMXoDCMYzoQ3uE3zudUzQzIhhqyWcRM8iPiuvhdEz1kIV9l8xSYQTi5czqvGAHc/yKyggaYpBmz3q4Mgso5OjhUszTyl2CYkSG0QnRE+VstaXiBWNciGC0mZBA9TPpOFnZYZYbjEnJcgHlh823wKXg2ZByE6orSCia7ad4e58TY/F6c8GmZr/2X2fcy9JygofnaVP/KHbfGqsePH4i6FUnFO0/IhfroEKJDhVBmnuEMzME3FSyxQOfnOTCb0rUguYKs1s",
+    "public_key_bytes": 897,
+    "created_at": "2026-12-18T01:21:07.379Z",
+    "verify_endpoint": "https://workatlas.co/api/notary/verify"
+}
