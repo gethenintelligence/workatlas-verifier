@@ -1,10 +1,36 @@
 {
     "ok": true,
     "algorithm": "FALCON-512",
-    "standard": "NIST FN-DSA (Falcon-512 Post-Quantum Lattice Signature)",
+    "standard": "NIST FN-DSA Draft (Falcon-512 Compact Lattice Signature)",
     "key_fingerprint": "falcon512:sha256:cd1d8ff2f1b88c561c44",
     "public_key_base64": "CSPAi8P0JOOe+XcT5WhiuHgawulADV25lXspnvRu0qLy3ZFmW1T16pDluDEw8OJcDRF57iOjWxJoitK357ZER0k8dWZzaottKIj42UeucwqSKcRorl+d4DfMR4ItmqYXAyr6IFjfxTcku2FsvRFQbXeVMdi1ZBcGYEEfKDbllrF9UGE8lZUZgKQXkBw4vNa9QzNMZHSIxFZdJIJhLQoxDFgnri0rkHQrQXnZxcJp5FOxhQmUSM1NPPhCOgasgT2JXllHqWhojpAhqgRouA16wZubFLQ6VQDx0LWuGWSm5wybpHGlEx+tjVG51Ym/ocwBQNo6G9zZrenuMiIedKoQ8PBSESw05pJx8sppLOH7KgUFJrxFaNvNBH4Qkj40kFeyXnClUDVMvFt63NtfmhOJ3ptE38lsgvzLccmrsyY5FCQ/hvKQ/YH2MyXnDKG0IIBWYn6hyAFAVgJr8LX5g+doierBhidAviaWg3j2Lss5AN2yTJI5LMp6sC8kZ1IarWioyx8i+Kfq4sqlBWIeO/xjlEFCXJkBCWm0WNaGs45vCjY5J5VSFSQ56ejNp4IK8jT3aG5gZPaphfIMyDTNmealXYa7aZngg8ECLKWII4Doap/qrvWcbvo2Eka0tNiaBbGeAlCOK56prWf4LYqflUPqgM/wujHyF3sLuzk4wSi/ipYheDg1qovpWQE8KxWfRB5g/3X+UAWs+GEHspK1fdY+IUsHZE+AL2duLn9sarg4WkkxXXqb+mkiCnlc/4AQ5qdppRWTDpFTWHKSOTvp/jVhuhRCTeQaLGK5TdHikPlKgANF+CqYScL3bcxclCM4mZh5XSjEIasck2+5NQv3lJgufGZQoxHoliqwZ0Vu1aO5KJf8SSJUFlfprAzVJYmxijNJrnL8e+h44ymQpdhyw1ApMhTTxUFB869xAQT1So0OMXoDCMYzoQ3uE3zudUzQzIhhqyWcRM8iPiuvhdEz1kIV9l8xSYQTi5czqvGAHc/yKyggaYpBmz3q4Mgso5OjhUszTyl2CYkSG0QnRE+VstaXiBWNciGC0mZBA9TPpOFnZYZYbjEnJcgHlh823wKXg2ZByE6orSCia7ad4e58TY/F6c8GmZr/2X2fcy9JygofnaVP/KHbfGqsePH4i6FUnFO0/IhfroEKJDhVBmnuEMzME3FSyxQOfnOTCb0rUguYKs1s",
     "public_key_bytes": 897,
     "created_at": "2026-12-18T01:21:07.379Z",
-    "verify_endpoint": "https://workatlas.co/api/notary/verify"
+    "verify_endpoint": "https://workatlas.co/api/notary/verify",
+    "authorities": {
+        "FALCON-512": {
+            "algorithm": "FALCON-512",
+            "standard": "NIST FN-DSA Draft (Falcon-512 Compact Lattice Signature)",
+            "key_fingerprint": "falcon512:sha256:cd1d8ff2f1b88c561c44",
+            "public_key_base64": "CSPAi8P0JOOe+XcT5WhiuHgawulADV25lXspnvRu0qLy3ZFmW1T16pDluDEw8OJcDRF57iOjWxJoitK357ZER0k8dWZzaottKIj42UeucwqSKcRorl+d4DfMR4ItmqYXAyr6IFjfxTcku2FsvRFQbXeVMdi1ZBcGYEEfKDbllrF9UGE8lZUZgKQXkBw4vNa9QzNMZHSIxFZdJIJhLQoxDFgnri0rkHQrQXnZxcJp5FOxhQmUSM1NPPhCOgasgT2JXllHqWhojpAhqgRouA16wZubFLQ6VQDx0LWuGWSm5wybpHGlEx+tjVG51Ym/ocwBQNo6G9zZrenuMiIedKoQ8PBSESw05pJx8sppLOH7KgUFJrxFaNvNBH4Qkj40kFeyXnClUDVMvFt63NtfmhOJ3ptE38lsgvzLccmrsyY5FCQ/hvKQ/YH2MyXnDKG0IIBWYn6hyAFAVgJr8LX5g+doierBhidAviaWg3j2Lss5AN2yTJI5LMp6sC8kZ1IarWioyx8i+Kfq4sqlBWIeO/xjlEFCXJkBCWm0WNaGs45vCjY5J5VSFSQ56ejNp4IK8jT3aG5gZPaphfIMyDTNmealXYa7aZngg8ECLKWII4Doap/qrvWcbvo2Eka0tNiaBbGeAlCOK56prWf4LYqflUPqgM/wujHyF3sLuzk4wSi/ipYheDg1qovpWQE8KxWfRB5g/3X+UAWs+GEHspK1fdY+IUsHZE+AL2duLn9sarg4WkkxXXqb+mkiCnlc/4AQ5qdppRWTDpFTWHKSOTvp/jVhuhRCTeQaLGK5TdHikPlKgANF+CqYScL3bcxclCM4mZh5XSjEIasck2+5NQv3lJgufGZQoxHoliqwZ0Vu1aO5KJf8SSJUFlfprAzVJYmxijNJrnL8e+h44ymQpdhyw1ApMhTTxUFB869xAQT1So0OMXoDCMYzoQ3uE3zudUzQzIhhqyWcRM8iPiuvhdEz1kIV9l8xSYQTi5czqvGAHc/yKyggaYpBmz3q4Mgso5OjhUszTyl2CYkSG0QnRE+VstaXiBWNciGC0mZBA9TPpOFnZYZYbjEnJcgHlh823wKXg2ZByE6orSCia7ad4e58TY/F6c8GmZr/2X2fcy9JygofnaVP/KHbfGqsePH4i6FUnFO0/IhfroEKJDhVBmnuEMzME3FSyxQOfnOTCb0rUguYKs1s",
+            "public_key_bytes": 897,
+            "created_at": "2026-12-18T01:21:07.379Z"
+        },
+        "ML-DSA-65": {
+            "algorithm": "ML-DSA-65",
+            "standard": "NIST FIPS 204 Finalized (ML-DSA-65 Module-Lattice Signature)",
+            "key_fingerprint": "mldsa65:sha256:c79bb347636813122529",
+            "public_key_base64": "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",
+            "public_key_bytes": 1952,
+            "created_at": "2026-12-20T22:39:50.943Z"
+        },
+        "SLH-DSA-SHA2-128f": {
+            "algorithm": "SLH-DSA-SHA2-128f",
+            "standard": "NIST FIPS 205 Finalized (SLH-DSA-SHA2-128f Stateless Hash-Based Signature)",
+            "key_fingerprint": "slhdsa128f:sha256:bf5901dbc19e85e037f5",
+            "public_key_base64": "1x9UwaXIhkcKTXosHZbXH/ny3/eF+YaSxOKLZmShIsA=",
+            "public_key_bytes": 32,
+            "created_at": "2026-12-20T22:39:50.902Z"
+        }
+    }
 }
