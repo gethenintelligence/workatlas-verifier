@@ -1,28 +1,28 @@
 {
     "ok": true,
-    "date": "2026-12-26",
-    "anchored_at": "2026-12-26T07:06:42.814Z",
-    "merkle_root_sha256": "7e5dc7c4fb08e7772b89759e2502da363e3016e0131ea2b3e6520360cf7fafe2",
-    "leaf_count": 14,
+    "date": "2026-12-27",
+    "anchored_at": "2026-12-27T06:58:02.217Z",
+    "merkle_root_sha256": "de382fb5bf124aacb1123240416f5e61a03ed5ca64aba6119fa0a1436c740701",
+    "leaf_count": 15,
     "counts": {
         "notary": 3,
         "witness": 1,
         "blackbox": 1,
-        "observatory": 9
+        "observatory": 10
     },
     "rfc3161": {
         "status": "anchored",
         "tsa_name": "DigiCert Public RFC 3161 TSA",
         "tsa_url": "http://timestamp.digicert.com",
-        "tsr_sha256": "a608ed67ac91f12b98a29e1b435c89c0b91ea95c80f89ca2d92162f3baf0946b",
-        "download_url": "https://workatlas.co/api/anchors/2026-12-26.tsr"
+        "tsr_sha256": "f87c4c2c09d83e873ce30ec554f6fa367472951f2b9eeec107949a2b94305d9b",
+        "download_url": "https://workatlas.co/api/anchors/2026-12-27.tsr"
     },
     "falcon": {
         "algorithm": "FALCON-512",
         "authority_key_fingerprint": "falcon512:sha256:cd1d8ff2f1b88c561c44",
-        "signature_base64": "OXzIJqZ5eH1rAnYulnOAh6yeRVr5zU1kWCrvAomSj4s5y3vas4MiXOAx4dNORBK3k3CRCCe+kPNMb8JA6suyyNTOfQXV6qhUSKadKI06J0CKSPN7pGefDFP62jpEoUeG4xZOjXDIM9Q721eMk+ERnQYA73Z58FQ9khrvAymrPtXHEP9sTaZK7YAwU0IFDBoirs46MULE5cLYPMlMiHzJslq6OViDbognZ0JjhimcOOEnlXHVF6DS3Hb5e+NaWHkOJr6Cc9PdDw4VaKrPDfJ6wr0d+Jssb72u+whAabAT4L7uCcNsp7ZWbnwU0E67sRwaNvbBmWYnyby65N795sFKqMdMDUWWTBk57mVGLWmqjsdn/XPPho91rb1NERUd+/DJZ0nzNGPg8bSZLlBKqhUZthC6GrWgrCUF53MzN37ln0zduxKsxDO3NkfnMg+NN9CLzXe0icd6g7E7cAxcbdfS5Kf4LtztWFzLt4lF8OIotwhKxyh/G7VpmCvs0em0Y4xbnpGnP+MehY1aqwjxRA86Vn34a0pZCpLgfOjCR4ho9vnmjwDlSFKPzp6tLVKJvrZ3jFtwY0yOWHjsMi+jCh4Ihb2L3wowaxCKmmVU8+T1TZzXm3TCWN94HKfPrSKMT2kTQbn5LksxfEk/8x8C7IcZbk4S66MjWDjEAMSqsMpSF43rb1C1Yg0qcHdcz/J20mJiF1mFuxxoegohxNUz57Oo+OQWWoHsxW0JgkkLbw+luTgliqw9pTZYznEHcJjvZCE/nUdajGZFhlma5QcPg/jcq8QdxbqhmUgknSuLtTIpkn5pa31s9T1EyzYVe7yfM8KyM8vqXQ1dWg21qIZzpRZe5NX7ocg1Gf37d92DpKx0"
+        "signature_base64": "OamzqbQT+v5cJbOlsB2h7sX54Hi4jN9c+9Bc56aOEnM4R4ZvHgG1bDi1oq93qj4VV8PWUXNfKo0OhMjz5pisvJ1zVX3EDyHfMNWtUmRiXHbWhsEmPokO9ZnQkSoKOTk1d3Y0VPS1X2cmUsKQqCjV+hjL1ZXHhAhTbM5bnGx6pLCtjO2D/fR/aGn6VShFlQZ1kq+oaH9Fu0yS+/9fq8FjSGJed+FvmmuiIauuxbhrjVVpXOPkS9veoyCeifd9Go8931b6apEynm0Ayyfw/EJlmPZjns0NNhHeJVllphHDevH15ToL28FhYuob2oPkY84Ev836bPDW5wcbP3fYKFbWPcsmDlOGrvv78z2yps4V9fshUa4weGrV+1c3i+gTN4y3ui9+9/yMJjlqVfWeF6gBXHLdeNbgf1sG6hkBSSlVkyMFN95IajGakkQIddW5hyCsEw0qTWtxBC85CY3octVo/LLj6NdnnDkBkEJ6cmKBv8/LKuqD7589JL4G2VgIVGTE5jcbSzwjzGLJXOWP37OSD8+P7LCghpkudz/LNs1R7Fcyqwc7mVRDTaDTbUq60QNt5S6PPxjNvSRSXkkOtCn9tcDzB6ctIzIb+kOgkUJZjivBPM3PHSp5qGnSFcnMnO0kcY1BiJjUGk13Og5hFEh+uTxZO8zzD8DoH/gaSJpXKdG6tFkyPMyr6zCGk/cmjd6NsDc8ZH0MjjsMUaiqVXGThqIQv8VbBZpRZHAmpNj8FbvlGbXat49nILx4F3plWjGqxiAFl6RgWAEkd5RZgnTNbFc4QvrZoZpmRWyV3RouHSZKl3OoUUud1XboXGAa1BVORv5LJyfc6FN3lDjw0qM1PD7WbmZsBjDr3VVocMpLl6g="
     },
     "verify_commands": {
-        "rfc3161": "curl -s https://workatlas.co/api/anchors/2026-12-26.tsr -o anchor.tsr && openssl ts -reply -in anchor.tsr -text"
+        "rfc3161": "curl -s https://workatlas.co/api/anchors/2026-12-27.tsr -o anchor.tsr && openssl ts -reply -in anchor.tsr -text"
     }
 }
